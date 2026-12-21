@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="design/logo/logo.svg" alt="Acordes logo: a white treble clef on a black background" width="160">
+</p>
+
 # Acordes
 
 Acordes is a free and open-source mobile app that shows how to play chords on string instruments. It computes every playable voicing of a chord on the phone and draws the fingering diagram, so it covers any combination of instrument, root and chord type.

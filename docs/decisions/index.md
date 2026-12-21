@@ -49,3 +49,4 @@ Decisions currently in force. Superseded decisions are not listed here; their fi
 | [0043](data/0043-keep-screen-on.md) | The screen stays on while the app is in use, with no setting | UI |
 | [0044](data/0044-first-run-setup.md) | First launch asks for instrument, naming system, handedness and orientation | UI |
 | [0045](data/0045-no-claude-md.md) | AGENTS.md is the only agent instructions file; there is no CLAUDE.md | Process |
+| [0046](data/0046-logo.md) | Logo: whole white treble clef on a black background | UI |
