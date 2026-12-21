@@ -1,0 +1,55 @@
+# --- Gradle ---
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+.kotlin/
+
+# --- Android ---
+local.properties
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+.externalNativeBuild/
+.cxx/
+lint-results*.html
+lint-results*.xml
+
+# --- Signing (keys live in the password manager and GitHub secrets, never here: decisions 0029 and 0041) ---
+*.jks
+*.keystore
+*.p12
+*.pepk
+keystore.properties
+signing.properties
+
+# --- IDEs and editors ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*~
+
+# --- Operating systems ---
+.DS_Store
+Thumbs.db
+
+# --- Logs and crash dumps ---
+*.log
+hs_err_pid*
+replay_pid*
+
+# --- Fastlane (only metadata/ is versioned: decision 0038) ---
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# --- Claude Code ---
+# Local state of the tests skill (see .claude/skills/tests/SKILL.md)
+.claude/test-ledger.json
+# Personal Claude Code settings
+.claude/settings.local.json
