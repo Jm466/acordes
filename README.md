@@ -6,7 +6,7 @@
 
 Acordes is a free and open-source mobile app that shows how to play chords on string instruments. It computes every playable voicing of a chord on the phone and draws the fingering diagram, so it covers any combination of instrument, root and chord type.
 
-> **Status:** design phase. The architecture and product decisions are recorded in [docs/decisions](docs/decisions/index.md); there is no code yet.
+> **Status:** early development. The architecture and product decisions are recorded in [docs/decisions](docs/decisions/index.md); the app only shows its name so far.
 
 ## Planned features
 
@@ -34,6 +34,17 @@ Planned for [F-Droid](https://f-droid.org) and Google Play, built reproducibly s
 - [Kotlin](https://kotlinlang.org) and [Compose Multiplatform](https://www.jetbrains.com/compose-multiplatform/), targeting Android (API 24+).
 - Hexagonal architecture, with top-level modules named after what the app does (`chords`, `voicings`, `instruments`, `notation`, `diagrams`, `playback`), each split into `domain`, `core` and `adapters`.
 - Strict formatting, static analysis and test coverage checks, enforced in CI.
+
+## Building
+
+You need JDK 21 and the Android SDK (`ANDROID_HOME` or `sdk.dir` in `local.properties`).
+
+```sh
+./gradlew :app:installDebug   # install on a connected device
+./gradlew check               # every test and quality check
+./gradlew spotlessApply       # fix the formatting
+./gradlew installGitHooks     # check formatting and detekt before each commit
+```
 
 ## Project documentation
 
