@@ -2,11 +2,11 @@
 
 | Field | Value |
 |---|---|
-| Status | Accepted |
+| Status | Superseded |
 | Date | 2026-12-21 |
 | Area | Domain |
 | Supersedes | — |
-| Superseded by | — |
+| Superseded by | [0056](0056-generated-and-usual-voicings.md) |
 | Extends | [0006](0006-multiple-ranked-voicings.md) |
 | Extended by | — |
 

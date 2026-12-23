@@ -2,11 +2,11 @@
 
 | Field | Value |
 |---|---|
-| Status | Accepted |
+| Status | Superseded |
 | Date | 2026-12-21 |
 | Area | Domain |
 | Supersedes | — |
-| Superseded by | — |
+| Superseded by | [0056](0056-generated-and-usual-voicings.md) |
 | Extends | [0005](0005-compute-voicings.md) |
 | Extended by | [0024](0024-fret-range-and-span.md) |
 

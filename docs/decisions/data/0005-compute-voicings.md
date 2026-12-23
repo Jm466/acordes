@@ -8,7 +8,7 @@
 | Supersedes | — |
 | Superseded by | — |
 | Extends | — |
-| Extended by | [0006](0006-multiple-ranked-voicings.md) |
+| Extended by | [0056](0056-generated-and-usual-voicings.md) |
 
 ## Context
 

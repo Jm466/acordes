@@ -9,7 +9,6 @@ Decisions currently in force. Superseded decisions are not listed here; their fi
 | [0003](data/0003-kotlin-compose-multiplatform.md) | Kotlin with Compose Multiplatform, Android as the only target for now | Architecture |
 | [0004](data/0004-hexagonal-screaming-architecture.md) | Hexagonal architecture, with top-level modules named by capability | Architecture |
 | [0005](data/0005-compute-voicings.md) | Chord voicings are computed from tuning and chord formula, not stored | Domain |
-| [0006](data/0006-multiple-ranked-voicings.md) | Each chord shows all its playable voicings, ranked | Domain |
 | [0007](data/0007-supported-instruments.md) | Initial instruments: guitar, laúd, bandurria and ukulele | Domain |
 | [0008](data/0008-initial-chord-types.md) | Initial chord types are the 13 common ones; no slash chords yet | Domain |
 | [0009](data/0009-note-naming-systems.md) | Solfège, English and German naming, as a setting independent of the UI language | Domain |
@@ -27,7 +26,6 @@ Decisions currently in force. Superseded decisions are not listed here; their fi
 | [0021](data/0021-material-3.md) | Material 3 with dark mode and dynamic color | UI |
 | [0022](data/0022-tablets-and-landscape.md) | Phones and tablets, portrait and landscape | UI |
 | [0023](data/0023-app-name.md) | The app is named "Acordes" | Distribution |
-| [0024](data/0024-fret-range-and-span.md) | Voicings searched up to fret 12; maximum span per instrument, changeable in settings | Domain |
 | [0025](data/0025-root-selector-sharp-flat.md) | Root selector with 12 common spellings and a ♯/♭ toggle | UI |
 | [0026](data/0026-capo-and-alternative-tunings.md) | Model supports capo and alternative tunings; the UI offers only the capo | Domain |
 | [0027](data/0027-accessibility.md) | Accessibility built in, including spoken chord diagrams | UI |
@@ -58,5 +56,6 @@ Decisions currently in force. Superseded decisions are not listed here; their fi
 | [0053](data/0053-hand-written-fakes.md) | Test doubles are hand-written fakes; no mocking library | Process |
 | [0054](data/0054-single-branch-main.md) | All development happens on `main`; no other branches, merges or pull requests | Process |
 | [0055](data/0055-ci-on-push-to-main.md) | GitHub Actions: all checks on every push to `main`, release builds from tags | Process |
+| [0056](data/0056-generated-and-usual-voicings.md) | All playable voicings up to fret 12 within each instrument's span, ranked; hand-written usual shapes come first and may omit the fifth | Domain |
 | [0057](data/0057-launch-on-emulators-in-ci.md) | CI launches the app on emulators with API 24 and the target version | Process |
 | [0058](data/0058-maven-central-mirror-in-ci.md) | CI downloads dependencies from Google's mirror of Maven Central | Process |
