@@ -2,11 +2,11 @@
 
 | Field | Value |
 |---|---|
-| Status | Accepted |
+| Status | Superseded |
 | Date | 2026-12-21 |
 | Area | Process |
 | Supersedes | — |
-| Superseded by | — |
+| Superseded by | [0055](0055-ci-on-push-to-main.md) |
 | Extends | [0018](0018-github-hosting.md) |
 | Extended by | [0041](0041-sign-releases-in-ci.md) |
 

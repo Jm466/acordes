@@ -8,7 +8,7 @@
 | Supersedes | — |
 | Superseded by | — |
 | Extends | — |
-| Extended by | [0034](0034-ci-github-actions.md) |
+| Extended by | [0034](0034-ci-github-actions.md), [0055](0055-ci-on-push-to-main.md) |
 
 ## Context
 

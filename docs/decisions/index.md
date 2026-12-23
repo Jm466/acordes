@@ -37,7 +37,6 @@ Decisions currently in force. Superseded decisions are not listed here; their fi
 | [0031](data/0031-ai-translations.md) | Translations produced entirely with AI | Localization |
 | [0032](data/0032-diagram-style-and-orientation.md) | Schematic vector style; vertical diagram by default, rotatable to horizontal | UI |
 | [0033](data/0033-strict-quality-tooling.md) | Strictest linting, formatting and quality checks, enforced locally and in CI | Process |
-| [0034](data/0034-ci-github-actions.md) | GitHub Actions: all checks on pull requests, release builds from tags | Process |
 | [0035](data/0035-privacy-policy-github-pages.md) | Privacy policy published on GitHub Pages | Distribution |
 | [0036](data/0036-semantic-versioning.md) | Semantic versioning, with versionCode derived from the version | Process |
 | [0037](data/0037-closed-to-contributions.md) | External pull requests are not accepted for now | Process |
@@ -57,3 +56,5 @@ Decisions currently in force. Superseded decisions are not listed here; their fi
 | [0051](data/0051-packages-and-naming-in-modules.md) | Packages split past 15 files; ports and `<Technology><Port>` adapters naming | Architecture |
 | [0052](data/0052-line-endings-and-editor-settings.md) | LF line endings and shared editor settings in `.gitattributes` and `.editorconfig` | Process |
 | [0053](data/0053-hand-written-fakes.md) | Test doubles are hand-written fakes; no mocking library | Process |
+| [0054](data/0054-single-branch-main.md) | All development happens on `main`; no other branches, merges or pull requests | Process |
+| [0055](data/0055-ci-on-push-to-main.md) | GitHub Actions: all checks on every push to `main`, release builds from tags | Process |

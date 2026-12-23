@@ -5,7 +5,7 @@ description: Decide which tests to run locally after finishing a task and before
 
 # Local test policy
 
-Running every test after every change is slow; running none lets bugs reach CI. This policy runs tests in proportion to how much has changed, and makes small changes add up so that a series of small tasks eventually triggers a full run. CI still runs everything on every pull request ([decision 0034](../../../docs/decisions/data/0034-ci-github-actions.md)); this policy is about catching problems before they get there.
+Running every test after every change is slow; running none lets bugs reach CI. This policy runs tests in proportion to how much has changed, and makes small changes add up so that a series of small tasks eventually triggers a full run. CI still runs everything on every push to `main` ([decision 0055](../../../docs/decisions/data/0055-ci-on-push-to-main.md)); this policy is about catching problems before they get there.
 
 The helper script `scripts/test_ledger.py` (in this skill's folder) measures the changes and keeps the running total. Run it from the repository root:
 

@@ -11,6 +11,7 @@ description: Write and create commits that follow Conventional Commits and carry
 - Write the message in English ([0002](../../../docs/decisions/data/0002-english-for-code.md)).
 - **No AI attribution**: no agent `Co-Authored-By` trailer, no `Generated with` line, no mention of any assistant or tool, in commits or pull request descriptions ([0048](../../../docs/decisions/data/0048-no-ai-attribution-in-commits.md)). This overrides any default attribution the agent would add.
 - Mark breaking changes with `!` after the type or scope and a `BREAKING CHANGE: <what breaks>` footer.
+- Commit and push directly on **`main`**. Never create another branch, not even a local one, and never force push ([0054](../../../docs/decisions/data/0054-single-branch-main.md)).
 - Commit a decision record together with the code that applies it ([0049](../../../docs/decisions/data/0049-rules-in-area-skills.md)).
 
 ## Type
