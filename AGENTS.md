@@ -10,7 +10,7 @@ The rules of each area live in a skill ([decision 0049](docs/decisions/data/0049
 |---|---|
 | [decisions](.claude/skills/decisions/SKILL.md) | Starting any task, or when the user takes, confirms or changes a decision |
 | [architecture](.claude/skills/architecture/SKILL.md) | Adding or moving code: capabilities, modules, packages, entities, use cases, ports, adapters, screens |
-| [build](.claude/skills/build/SKILL.md) | Adding a module or a dependency, or changing Gradle, the quality tools or the CI |
+| [gradle-build](.claude/skills/gradle-build/SKILL.md) | Adding a module or a dependency, or changing Gradle, the quality tools or the CI |
 | [localized-texts](.claude/skills/localized-texts/SKILL.md) | Writing any text the user can see or hear |
 | [writing-tests](.claude/skills/writing-tests/SKILL.md) | Adding a feature, fixing a bug, adding a port or writing tests |
 | [tests](.claude/skills/tests/SKILL.md) | Finishing a task, and before every commit, to decide which tests to run |
