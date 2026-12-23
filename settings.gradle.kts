@@ -33,4 +33,5 @@ dependencyResolutionManagement {
 rootProject.name = "acordes"
 
 include(":app")
+include(":instruments:domain")
 include(":music:domain")
