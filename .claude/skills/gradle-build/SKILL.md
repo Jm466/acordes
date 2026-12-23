@@ -1,5 +1,5 @@
 ---
-name: build
+name: gradle-build
 description: Change the Gradle build, its quality tools and the CI of Acordes — convention plugins, version catalog, dependency checksums, tool exceptions and GitHub Actions. Use this skill when adding a module, a dependency or a plugin, updating a version, changing a quality rule or the CI, or when the build fails on dependency verification.
 ---
 
