@@ -8,7 +8,7 @@
 | Supersedes | — |
 | Superseded by | — |
 | Extends | — |
-| Extended by | — |
+| Extended by | [0051](0051-packages-and-naming-in-modules.md) |
 
 ## Context
 

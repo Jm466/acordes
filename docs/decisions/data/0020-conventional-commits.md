@@ -8,7 +8,7 @@
 | Supersedes | — |
 | Superseded by | — |
 | Extends | — |
-| Extended by | — |
+| Extended by | [0048](0048-no-ai-attribution-in-commits.md) |
 
 ## Context
 

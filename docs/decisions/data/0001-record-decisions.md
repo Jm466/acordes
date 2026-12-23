@@ -8,7 +8,7 @@
 | Supersedes | — |
 | Superseded by | — |
 | Extends | — |
-| Extended by | — |
+| Extended by | [0049](0049-rules-in-area-skills.md) |
 
 ## Context
 

@@ -50,3 +50,10 @@ Decisions currently in force. Superseded decisions are not listed here; their fi
 | [0044](data/0044-first-run-setup.md) | First launch asks for instrument, naming system, handedness and orientation | UI |
 | [0045](data/0045-no-claude-md.md) | AGENTS.md is the only agent instructions file; there is no CLAUDE.md | Process |
 | [0046](data/0046-logo.md) | Logo: whole white treble clef on a black background | UI |
+| [0047](data/0047-confirm-before-implementing.md) | Agents ask their questions and confirm their understanding before implementing | Process |
+| [0048](data/0048-no-ai-attribution-in-commits.md) | Commits and pull requests carry no AI attribution | Process |
+| [0049](data/0049-rules-in-area-skills.md) | Area rules live in skills; decisions may state a rationale, travel with their code and are consolidated after one extension | Process |
+| [0050](data/0050-test-names-in-backticks.md) | Test names are sentences in backticks | Process |
+| [0051](data/0051-packages-and-naming-in-modules.md) | Packages split past 15 files; ports and `<Technology><Port>` adapters naming | Architecture |
+| [0052](data/0052-line-endings-and-editor-settings.md) | LF line endings and shared editor settings in `.gitattributes` and `.editorconfig` | Process |
+| [0053](data/0053-hand-written-fakes.md) | Test doubles are hand-written fakes; no mocking library | Process |

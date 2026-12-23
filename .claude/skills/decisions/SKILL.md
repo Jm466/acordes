@@ -70,6 +70,7 @@ Relations go both ways: when you write "Extends 0005" in the new file, also add 
 |---|---|---|
 | Context | yes | The problem or need, the forces and constraints at play, and the criteria used to decide. Enough for someone who wasn't in the conversation. |
 | Decision | yes | What was decided, stated affirmatively ("We use…", "The app shows…"). Concrete enough to act on. |
+| Rationale | optional | Why the chosen option was preferred: the reasons that made it win, so a later change can check whether they still hold ([0049](../../../docs/decisions/data/0049-rules-in-area-skills.md)). Leave it out when Context and Decision make it obvious. Why each other option lost goes in Alternatives considered. |
 | Alternatives considered | if there were any | Each option weighed and why it was not chosen. Prevents re-opening the same discussion later. |
 | Consequences | yes | What becomes easier and harder, risks, and follow-up work this decision creates. |
 | Open questions | optional | Details deliberately left for later, so nobody mistakes them for decided. |
@@ -97,10 +98,18 @@ Empty output (or no git repository yet) means it was never committed and can sti
 
 If a new decision both replaces one decision and adjusts another, fill in both relations.
 
+**Consolidate instead of extending twice** ([0049](../../../docs/decisions/data/0049-rules-in-area-skills.md)): a decision receives at most one extension. When it would receive a second, write one new decision that restates everything still in force on the topic and **supersedes** the original and its extension, so a reader never needs more than two files. Decisions that already have several extensions are consolidated the next time they change.
+
+## Rules in skills and commits
+
+- A decision that sets a rule an area must always follow is also written, as a short rule with a link to the decision, in that area's skill in `.claude/skills/` (the table in `AGENTS.md` lists them). If no skill covers the area, create one and add it to that table. When a decision is superseded or extended, update the skills that link it.
+- Commit a decision in the same commit as the code that applies it, when there is code.
+
 ## Checklist before finishing
 
 - One file per decision, numbered consecutively, written in English.
 - Header complete; every relation is a link and is mirrored in the other file.
 - Index updated: new decisions added, superseded ones removed, sorted by number.
 - No committed file modified outside the three mutable header fields.
+- Rules that the decision sets are in the area's skill, and no decision has more than one extension.
 - Tell the user which decisions you recorded (number and one-line summary) and which points remain open.

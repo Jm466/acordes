@@ -18,6 +18,10 @@
 
 <!-- What was decided, stated affirmatively and concretely. -->
 
+## Rationale
+
+<!-- Optional: why the chosen option was preferred. Remove if Context and Decision already make it obvious. -->
+
 ## Alternatives considered
 
 <!-- Each option weighed and why it was not chosen. Remove if there were none. -->
