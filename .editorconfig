@@ -16,6 +16,8 @@ indent_size = 2
 end_of_line = crlf
 
 [*.{kt,kts}]
+# The limit of detekt; ktlint_official would wrap at 140
+max_line_length = 120
 ktlint_code_style = ktlint_official
 ktlint_experimental = enabled
 # Composable functions are named in PascalCase, as Compose requires

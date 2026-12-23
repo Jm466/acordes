@@ -1,0 +1,37 @@
+# Built upon detekt's default configuration with every rule active (decision 0033).
+# Every exception needs a comment explaining why.
+config:
+  warningsAsErrors: true
+
+comments:
+  UndocumentedPublicClass:
+    # An unnamed companion object has nothing to document beyond its members.
+    ignoreDefaultCompanionObject: true
+  UndocumentedPublicProperty:
+    # Comments explain only what is not obvious, and enum entries are often self-explanatory.
+    ignoreEnumEntries: true
+
+naming:
+  FunctionNameMaxLength:
+    # Test names are sentences (decision 0050).
+    excludes: ['**/*Test/**', '**/test/**']
+  FunctionNameMinLength:
+    # Factory functions are named `of`, by Kotlin convention.
+    minimumFunctionNameLength: 2
+  FunctionNaming:
+    # Composable functions that emit UI are named like types, by Compose convention.
+    ignoreAnnotated: ['Composable']
+
+potential-bugs:
+  UnnamedParameterUse:
+    # The order of the arguments of assertions is well known.
+    excludes: ['**/*Test/**', '**/test/**']
+
+style:
+  DataClassContainsFunctions:
+    # Value objects of the domain have behavior: operators and functions that return a modified copy.
+    allowOperators: true
+    conversionFunctionPrefix: ['to', 'as', 'with']
+  RedundantVisibilityModifier:
+    # The compiler's strict explicit API mode requires `public`.
+    active: false

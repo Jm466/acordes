@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Every issue is an error (decision 0033). Every exception needs a comment explaining why. -->
+<lint>
+    <!-- targetSdk follows the version required by Google Play, not the newest one (decision 0019). -->
+    <issue id="OldTargetApi" severity="ignore" />
+
+    <!-- These compare versions with online repositories, so a new release would break an unchanged build. -->
+    <issue id="AndroidGradlePluginVersion" severity="ignore" />
+    <issue id="GradleDependency" severity="ignore" />
+    <issue id="NewerVersionAvailable" severity="ignore" />
+</lint>

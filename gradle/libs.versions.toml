@@ -1,0 +1,56 @@
+[versions]
+# detekt documents the Gradle, Kotlin and AGP versions each release is built against. Upgrade them together:
+# https://detekt.dev/docs/introduction/compatibility
+agp = "9.5.3"
+detekt = "2.0.0-alpha.8"
+kotlin = "2.5.0"
+
+activity = "1.13.1"
+androidxTest = "1.7.0"
+compileSdk = "37"
+compileSdkMinor = "1"
+compose = "1.13.0"
+composeRules = "0.7.0"
+# The last version for ktlint 1.x.
+composeRulesKtlint = "0.6.10"
+dependencyAnalysis = "3.21.0"
+junit = "4.13.2"
+jvmTarget = "17"
+konsist = "0.17.3"
+kover = "0.9.11"
+# Spotless does not support ktlint 2.x yet: https://github.com/diffplug/spotless/issues/3156
+ktlint = "1.8.0"
+licensee = "1.14.1"
+minSdk = "24"
+robolectric = "4.18.1"
+roborazzi = "1.82.0"
+spotless = "8.9.0"
+# Latest version required by Google Play, not the newest one available (decision 0019).
+targetSdk = "36"
+
+[libraries]
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activity" }
+androidx-test-core = { module = "androidx.test:core", version.ref = "androidxTest" }
+compose-foundation = { module = "org.jetbrains.compose.foundation:foundation", version.ref = "compose" }
+compose-material3 = { module = "org.jetbrains.compose.material3:material3", version.ref = "compose" }
+compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "compose" }
+compose-ui = { module = "org.jetbrains.compose.ui:ui", version.ref = "compose" }
+composeRules-detekt = { module = "io.nlopez.compose.rules:detekt", version.ref = "composeRules" }
+junit = { module = "junit:junit", version.ref = "junit" }
+konsist = { module = "com.lemonappdev:konsist", version.ref = "konsist" }
+kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
+kotlin-test-junit = { module = "org.jetbrains.kotlin:kotlin-test-junit", version.ref = "kotlin" }
+robolectric = { module = "org.robolectric:robolectric", version.ref = "robolectric" }
+roborazzi = { module = "io.github.takahirom.roborazzi:roborazzi", version.ref = "roborazzi" }
+
+# Gradle plugins, as dependencies of build-logic
+plugin-agp = { module = "com.android.tools.build:gradle", version.ref = "agp" }
+plugin-compose = { module = "org.jetbrains.compose:compose-gradle-plugin", version.ref = "compose" }
+plugin-composeCompiler = { module = "org.jetbrains.kotlin:compose-compiler-gradle-plugin", version.ref = "kotlin" }
+plugin-dependencyAnalysis = { module = "com.autonomousapps:dependency-analysis-gradle-plugin", version.ref = "dependencyAnalysis" }
+plugin-detekt = { module = "dev.detekt:detekt-gradle-plugin", version.ref = "detekt" }
+plugin-kotlin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+plugin-kover = { module = "org.jetbrains.kotlinx:kover-gradle-plugin", version.ref = "kover" }
+plugin-licensee = { module = "app.cash.licensee:licensee-gradle-plugin", version.ref = "licensee" }
+plugin-roborazzi = { module = "io.github.takahirom.roborazzi:roborazzi-gradle-plugin", version.ref = "roborazzi" }
+plugin-spotless = { module = "com.diffplug.spotless:spotless-plugin-gradle", version.ref = "spotless" }

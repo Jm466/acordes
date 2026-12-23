@@ -2,4 +2,5 @@
 * text=auto eol=lf
 
 # cmd.exe can misread batch files with LF line endings, such as gradlew.bat
-*.{bat,cmd} text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf

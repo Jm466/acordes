@@ -1,0 +1,4 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Formatting and detekt before each commit (decision 0033). Install with ./gradlew installGitHooks
+exec ./gradlew --quiet spotlessCheck detekt
