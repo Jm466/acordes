@@ -58,3 +58,5 @@ Decisions currently in force. Superseded decisions are not listed here; their fi
 | [0053](data/0053-hand-written-fakes.md) | Test doubles are hand-written fakes; no mocking library | Process |
 | [0054](data/0054-single-branch-main.md) | All development happens on `main`; no other branches, merges or pull requests | Process |
 | [0055](data/0055-ci-on-push-to-main.md) | GitHub Actions: all checks on every push to `main`, release builds from tags | Process |
+| [0057](data/0057-launch-on-emulators-in-ci.md) | CI launches the app on emulators with API 24 and the target version | Process |
+| [0058](data/0058-maven-central-mirror-in-ci.md) | CI downloads dependencies from Google's mirror of Maven Central | Process |

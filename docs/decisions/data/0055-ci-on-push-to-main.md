@@ -8,7 +8,7 @@
 | Supersedes | [0034](0034-ci-github-actions.md) |
 | Superseded by | — |
 | Extends | [0018](0018-github-hosting.md) |
-| Extended by | — |
+| Extended by | [0057](0057-launch-on-emulators-in-ci.md) |
 
 ## Context
 
