@@ -13,6 +13,16 @@ The helper script `scripts/test_ledger.py` (in this skill's folder) measures the
 python3 .claude/skills/tests/scripts/test_ledger.py <command>
 ```
 
+## JDK
+
+Gradle must run with the JDK in `.tools/jdk` (and the Android SDK in `.tools/android-sdk`), not with the system's. `scripts/dev-env.sh` points the shell at them. The agent's shell state does not persist between commands, so source it in the same command as every `./gradlew` call:
+
+```sh
+source scripts/dev-env.sh && ./gradlew check
+```
+
+If it warns that the JDK is not installed, run `scripts/install-dev-environment.sh` first.
+
 ## Workflow
 
 Follow these steps once the task's work is done, before committing:
@@ -76,7 +86,7 @@ So three small tasks add up to a medium one, and two medium ones to a large one.
 The affected tests are those of every module the task changed **plus every module that depends on them**: a change to `:modules:music:domain` affects nearly the whole app, and that is intended. Gradle computes the dependents with `buildDependents`, which builds and checks (unit tests, Android Lint) the module and all modules that depend on it:
 
 ```sh
-./gradlew :modules:voicings:domain:buildDependents :modules:voicings:core:buildDependents
+source scripts/dev-env.sh && ./gradlew :modules:voicings:domain:buildDependents :modules:voicings:core:buildDependents
 ```
 
 Module paths follow the structure of [0004](../../../docs/decisions/data/0004-hexagonal-screaming-architecture.md) and [0059](../../../docs/decisions/data/0059-app-code-under-modules.md): `modules/<capability>/<layer>/` is the module `:modules:<capability>:<layer>`, and `modules/app/` is `:modules:app`.
@@ -84,7 +94,7 @@ Module paths follow the structure of [0004](../../../docs/decisions/data/0004-he
 ### All tests
 
 ```sh
-./gradlew check
+source scripts/dev-env.sh && ./gradlew check
 ```
 
 This is the complete quality gate of [0033](../../../docs/decisions/data/0033-strict-quality-tooling.md): every unit test, Android Lint, Konsist, Kover thresholds and Roborazzi screenshots. Formatting and detekt also run in the pre-commit hook on every commit, at any level.

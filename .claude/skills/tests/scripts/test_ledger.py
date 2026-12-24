@@ -181,9 +181,14 @@ def level_for(total: int) -> str:
     return "small" if total > 0 else "none"
 
 
+# Gradle must run with the JDK in .tools/, and the shell state does not persist between the agent's commands.
+GRADLE = "source scripts/dev-env.sh && ./gradlew"
+CHECK_COMMAND = f"{GRADLE} check"
+
+
 def affected_command(modules: list[str]) -> str:
     targets = " ".join(f"{m}:buildDependents" for m in modules) if modules else "<module>:buildDependents"
-    return f"./gradlew {targets}"
+    return f"{GRADLE} {targets}"
 
 
 def add(size: str, summary: str, modules: list[str]) -> None:
@@ -208,10 +213,10 @@ def add(size: str, summary: str, modules: list[str]) -> None:
         print(f"1. Before committing, run the affected tests:\n   {affected_command(modules)}")
     elif level == "medium":
         print(f"1. Now, run the affected tests:\n   {affected_command(modules)}")
-        print("2. Before committing, run all tests:\n   ./gradlew check")
+        print(f"2. Before committing, run all tests:\n   {CHECK_COMMAND}")
         print("3. When ./gradlew check passes: test_ledger.py reset")
     else:
-        print("1. Now, run all tests:\n   ./gradlew check")
+        print(f"1. Now, run all tests:\n   {CHECK_COMMAND}")
         print("2. When ./gradlew check passes: test_ledger.py reset")
 
 
