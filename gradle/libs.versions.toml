@@ -10,10 +10,14 @@ androidxTest = "1.7.0"
 compileSdk = "37"
 compileSdkMinor = "1"
 compose = "1.13.0"
+composeNavigation = "2.10.0"
 composeRules = "0.7.0"
 # The last version for ktlint 1.x.
 composeRulesKtlint = "0.6.10"
+coroutines = "1.11.0"
+datastore = "1.3.0"
 dependencyAnalysis = "3.21.0"
+jetpackComposeUi = "1.13.0"
 junit = "4.13.2"
 jvmTarget = "17"
 konsist = "0.17.3"
@@ -31,15 +35,25 @@ targetSdk = "36"
 [libraries]
 androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activity" }
 androidx-test-core = { module = "androidx.test:core", version.ref = "androidxTest" }
+compose-animation = { module = "org.jetbrains.compose.animation:animation", version.ref = "compose" }
+compose-components-resources = { module = "org.jetbrains.compose.components:components-resources", version.ref = "compose" }
 compose-foundation = { module = "org.jetbrains.compose.foundation:foundation", version.ref = "compose" }
 compose-material3 = { module = "org.jetbrains.compose.material3:material3", version.ref = "compose" }
+compose-material3-adaptiveNavigationSuite = { module = "org.jetbrains.compose.material3:material3-adaptive-navigation-suite", version.ref = "compose" }
+compose-navigation = { module = "org.jetbrains.androidx.navigation:navigation-compose", version.ref = "composeNavigation" }
 compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "compose" }
+compose-runtime-saveable = { module = "org.jetbrains.compose.runtime:runtime-saveable", version.ref = "compose" }
 compose-ui = { module = "org.jetbrains.compose.ui:ui", version.ref = "compose" }
+compose-ui-test-junit4 = { module = "org.jetbrains.compose.ui:ui-test-junit4", version.ref = "compose" }
+# Compose Multiplatform does not publish it; its version is the Jetpack Compose UI that compose-ui uses on Android.
+compose-ui-test-manifest = { module = "androidx.compose.ui:ui-test-manifest", version.ref = "jetpackComposeUi" }
 composeRules-detekt = { module = "io.nlopez.compose.rules:detekt", version.ref = "composeRules" }
+datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastore" }
 junit = { module = "junit:junit", version.ref = "junit" }
 konsist = { module = "com.lemonappdev:konsist", version.ref = "konsist" }
 kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
 kotlin-test-junit = { module = "org.jetbrains.kotlin:kotlin-test-junit", version.ref = "kotlin" }
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
 robolectric = { module = "org.robolectric:robolectric", version.ref = "robolectric" }
 roborazzi = { module = "io.github.takahirom.roborazzi:roborazzi", version.ref = "roborazzi" }
 

@@ -12,7 +12,7 @@ Ask the user before adding a dependency, a plugin, a tool or an exception to a r
 | Path | Contains |
 |---|---|
 | `gradle/libs.versions.toml` | Every version and dependency |
-| `build-logic/` | Convention plugins: `acordes.pure` for `domain` and `core`, `acordes.app` for `:modules:app`, `acordes.quality` (applied by both) and `acordes.root` |
+| `build-logic/` | Convention plugins: `acordes.pure` for `domain` and `core`, `acordes.adapters` for `adapters`, `acordes.app` for `:modules:app`, `acordes.quality` (applied by all three) and `acordes.root` |
 | `config/` | detekt and Android Lint configuration, and the git hooks |
 | `gradle.properties` | The app version, from which `versionCode` is derived ([0036](../../../docs/decisions/data/0036-semantic-versioning.md)) |
 | `gradle/verification-metadata.xml` | Checksum of every dependency ([0014](../../../docs/decisions/data/0014-offline-no-permissions.md)) |
@@ -30,8 +30,17 @@ Ask the user before adding a dependency, a plugin, a tool or an exception to a r
 ## Adding a module
 
 1. Add it to `settings.gradle.kts`.
-2. Create its `build.gradle.kts` with the SPDX header, `id("acordes.pure")` and its dependencies.
-3. There is no convention plugin for `adapters` yet: create it with the first module that needs it.
+2. Create its `build.gradle.kts` with the SPDX header, `id("acordes.pure")` (`domain`, `core`) or `id("acordes.adapters")` (`adapters`), and its dependencies.
+3. `acordes.adapters` applies Kotlin Multiplatform with the `com.android.kotlin.multiplatform.library` Android target, Compose and Roborazzi. Its namespace and the package of the generated `Res` class come from the module path: `org.acordes.<capability>.adapters` and `org.acordes.<capability>.adapters.resources`. Dependencies go in the `commonMain` and `androidHostTest` source sets; the test activity of Compose (`compose-ui-test-manifest`) is `runtimeOnly` in `androidHostTest`, and `debugRuntimeOnly` in `:modules:app`.
+
+## Exceptions in force
+
+Approved exceptions to the quality tools, with the reason next to them in the configuration:
+
+| Where | Exception | Why |
+|---|---|---|
+| `acordes.adapters`, Kover | The generated `…adapters.resources` package is left out of coverage | It holds the accessors the Compose resources plugin generates |
+| `acordes.adapters`, Android Lint | `ignoreTestSources = true` | Linting the host tests of these modules makes the app's lint report `MainActivity` and `AcordesApplication` as missing from the manifest |
 
 ## Changing dependencies
 

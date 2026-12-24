@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Impostazioni</string>
+    <string name="settings_general_header">Generale</string>
+    <string name="settings_instrument_title">Strumento</string>
+    <string name="settings_naming_system_title">Nomi delle note</string>
+    <string name="settings_handedness_title">Lateralità</string>
+    <string name="settings_diagram_header">Diagrammi</string>
+    <string name="settings_orientation_title">Orientamento del diagramma</string>
+    <string name="settings_symbols_header">Simboli degli accordi</string>
+    <string name="symbol_major_seventh_title">Settima maggiore</string>
+    <string name="symbol_minor_title">Minore</string>
+    <string name="symbol_diminished_title">Diminuito</string>
+    <string name="symbol_augmented_title">Aumentato</string>
+    <string name="symbol_half_diminished_title">Semidiminuito</string>
+    <string name="dialog_cancel">Annulla</string>
+
+    <string name="instrument_guitar">Chitarra</string>
+    <string name="instrument_laud">Laúd</string>
+    <string name="instrument_bandurria">Bandurria</string>
+    <string name="instrument_ukulele">Ukulele</string>
+    <string name="naming_system_solfege">Solfeggio (Do Re Mi)</string>
+    <string name="naming_system_english">Inglese (C D E)</string>
+    <string name="naming_system_german">Tedesco (C D E … H)</string>
+    <string name="handedness_right">Per destrimani</string>
+    <string name="handedness_left">Per mancini</string>
+    <string name="orientation_follow_screen">Segui lo schermo</string>
+    <string name="orientation_vertical">Sempre verticale</string>
+    <string name="orientation_horizontal">Sempre orizzontale</string>
+
+    <string name="setup_title">Configurazione iniziale</string>
+    <string name="setup_step">Passaggio %1$d di %2$d</string>
+    <string name="setup_instrument_question">Quale strumento suoni?</string>
+    <string name="setup_naming_system_question">Come chiami le note?</string>
+    <string name="setup_handedness_question">Suoni da destrimane o da mancino?</string>
+    <string name="setup_change_later">Potrai cambiarlo più tardi nelle Impostazioni.</string>
+    <string name="setup_previous">Indietro</string>
+    <string name="setup_next">Avanti</string>
+    <string name="setup_finish">Inizia</string>
+</resources>

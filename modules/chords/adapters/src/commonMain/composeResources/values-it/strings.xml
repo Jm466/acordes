@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chords_title">Accordi</string>
+    <string name="chords_placeholder">Qui sceglierai un accordo e vedrai come suonarlo.</string>
+    <string name="identify_title">Identifica</string>
+    <string name="identify_placeholder">Qui segnerai una posizione e l’app ti dirà di quale accordo si tratta.</string>
+</resources>

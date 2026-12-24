@@ -8,7 +8,7 @@
 | Supersedes | — |
 | Superseded by | — |
 | Extends | — |
-| Extended by | — |
+| Extended by | [0068](0068-main-navigation.md) |
 
 ## Context
 

@@ -9,20 +9,21 @@ The full rationale is in [0004](../../../docs/decisions/data/0004-hexagonal-scre
 
 ## Modules
 
-All the app's code lives in `modules/`: one folder per capability (`music`, `instruments`, `chords`, `voicings`, `notation`, `diagrams`, `playback`) plus `app`. `build-logic/` holds build code, not app code, and stays at the root. Gradle project paths include the folder: `modules/chords/domain/` is `:modules:chords:domain`. Each capability has up to three Gradle modules:
+All the app's code lives in `modules/`: one folder per capability (`music`, `instruments`, `chords`, `voicings`, `notation`, `diagrams`, `playback`, `settings`, `learning`) plus `app`. `build-logic/` holds build code, not app code, and stays at the root. Gradle project paths include the folder: `modules/chords/domain/` is `:modules:chords:domain`. Each capability has up to three Gradle modules:
 
 | Module | Contains | May depend on |
 |---|---|---|
 | `:modules:<capability>:domain` | Entities, value objects, pure domain services (`Chord`, `Tuning`, the voicing generator) | `:modules:music:domain`, other capabilities' `domain` |
 | `:modules:<capability>:core` | Use cases (inbound ports) and outbound port interfaces | its own `domain`, other capabilities' `domain` and `core` |
-| `:modules:<capability>:adapters` | Compose screens and components (driving), DataStore and audio (driven) | its own `core` and `domain`, Compose, platform APIs |
+| `:modules:<capability>:adapters` | Compose screens and components (driving), DataStore and audio (driven). Kotlin Multiplatform with an Android target: shared code in `commonMain`, Android APIs in `androidMain` | its own `core` and `domain`, other capabilities' `domain`, Compose, platform APIs |
 | `:modules:app` | Composition root: manual wiring, navigation, Android entry point | everything |
 
 ## Rules
 
 - `domain` and `core` are pure Kotlin in `commonMain`: no Android, Compose or other framework types, and no user-visible texts. They report results with return values and their own types.
 - Dependencies point inwards: adapters → core → domain. A capability never depends on another capability's `adapters`.
-- Only `:modules:app` creates adapters and use cases and connects them, by hand (no Hilt or Koin). Adapters receive use cases and ports through their constructor.
+- Only `:modules:app` creates adapters and use cases and connects them, by hand (no Hilt or Koin). Adapters receive use cases and ports through their constructor. A driven adapter that needs an Android `Context` exposes a factory function in `androidMain` that returns the port, such as `createSettingsStore(context): SettingsStore`, and keeps its class `internal`.
+- What lives as long as the process (stores, the scope that runs saves) is held by `AcordesApplication`; `MainActivity` creates the use cases and passes them to the UI.
 - Technology types stay in their adapter. Ports take and return domain types only.
 - Packages are `org.acordes.<capability>.<layer>`, without `modules` ([0017](../../../docs/decisions/data/0017-application-id.md)).
 - Outbound ports are named after what they provide (`PreferencesStore`, `AudioOutput`); implementations `<Technology><Port>` (`DataStorePreferencesStore`). Use cases are verb phrases without a suffix (`FindVoicings`, `PlayChord`).

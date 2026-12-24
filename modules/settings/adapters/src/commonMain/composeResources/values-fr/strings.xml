@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_general_header">Général</string>
+    <string name="settings_instrument_title">Instrument</string>
+    <string name="settings_naming_system_title">Noms des notes</string>
+    <string name="settings_handedness_title">Latéralité</string>
+    <string name="settings_diagram_header">Diagrammes</string>
+    <string name="settings_orientation_title">Orientation du diagramme</string>
+    <string name="settings_symbols_header">Symboles des accords</string>
+    <string name="symbol_major_seventh_title">Septième majeure</string>
+    <string name="symbol_minor_title">Mineur</string>
+    <string name="symbol_diminished_title">Diminué</string>
+    <string name="symbol_augmented_title">Augmenté</string>
+    <string name="symbol_half_diminished_title">Demi-diminué</string>
+    <string name="dialog_cancel">Annuler</string>
+
+    <string name="instrument_guitar">Guitare</string>
+    <string name="instrument_laud">Laúd</string>
+    <string name="instrument_bandurria">Bandurria</string>
+    <string name="instrument_ukulele">Ukulélé</string>
+    <string name="naming_system_solfege">Solfège (Do Re Mi)</string>
+    <string name="naming_system_english">Anglais (C D E)</string>
+    <string name="naming_system_german">Allemand (C D E … H)</string>
+    <string name="handedness_right">Pour droitiers</string>
+    <string name="handedness_left">Pour gauchers</string>
+    <string name="orientation_follow_screen">Suivre l’écran</string>
+    <string name="orientation_vertical">Toujours vertical</string>
+    <string name="orientation_horizontal">Toujours horizontal</string>
+
+    <string name="setup_title">Configuration initiale</string>
+    <string name="setup_step">Étape %1$d sur %2$d</string>
+    <string name="setup_instrument_question">De quel instrument jouez-vous ?</string>
+    <string name="setup_naming_system_question">Comment nommez-vous les notes ?</string>
+    <string name="setup_handedness_question">Jouez-vous en droitier ou en gaucher ?</string>
+    <string name="setup_change_later">Vous pourrez le modifier plus tard dans les Paramètres.</string>
+    <string name="setup_previous">Précédent</string>
+    <string name="setup_next">Suivant</string>
+    <string name="setup_finish">Commencer</string>
+</resources>

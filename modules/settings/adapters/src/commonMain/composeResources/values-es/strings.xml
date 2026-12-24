@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_general_header">General</string>
+    <string name="settings_instrument_title">Instrumento</string>
+    <string name="settings_naming_system_title">Nombres de las notas</string>
+    <string name="settings_handedness_title">Lateralidad</string>
+    <string name="settings_diagram_header">Diagramas</string>
+    <string name="settings_orientation_title">Orientación del diagrama</string>
+    <string name="settings_symbols_header">Símbolos de los acordes</string>
+    <string name="symbol_major_seventh_title">Séptima mayor</string>
+    <string name="symbol_minor_title">Menor</string>
+    <string name="symbol_diminished_title">Disminuido</string>
+    <string name="symbol_augmented_title">Aumentado</string>
+    <string name="symbol_half_diminished_title">Semidisminuido</string>
+    <string name="dialog_cancel">Cancelar</string>
+
+    <string name="instrument_guitar">Guitarra</string>
+    <string name="instrument_laud">Laúd</string>
+    <string name="instrument_bandurria">Bandurria</string>
+    <string name="instrument_ukulele">Ukelele</string>
+    <string name="naming_system_solfege">Solfeo (Do Re Mi)</string>
+    <string name="naming_system_english">Inglés (C D E)</string>
+    <string name="naming_system_german">Alemán (C D E … H)</string>
+    <string name="handedness_right">Para diestros</string>
+    <string name="handedness_left">Para zurdos</string>
+    <string name="orientation_follow_screen">Seguir la pantalla</string>
+    <string name="orientation_vertical">Siempre vertical</string>
+    <string name="orientation_horizontal">Siempre horizontal</string>
+
+    <string name="setup_title">Configuración inicial</string>
+    <string name="setup_step">Paso %1$d de %2$d</string>
+    <string name="setup_instrument_question">¿Qué instrumento tocas?</string>
+    <string name="setup_naming_system_question">¿Cómo llamas a las notas?</string>
+    <string name="setup_handedness_question">¿Tocas a diestras o a zurdas?</string>
+    <string name="setup_change_later">Podrás cambiarlo más tarde en Ajustes.</string>
+    <string name="setup_previous">Anterior</string>
+    <string name="setup_next">Siguiente</string>
+    <string name="setup_finish">Empezar</string>
+</resources>

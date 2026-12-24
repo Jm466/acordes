@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chords_title">Accords</string>
+    <string name="chords_placeholder">Ici, vous choisirez un accord et verrez comment le jouer.</string>
+    <string name="identify_title">Identifier</string>
+    <string name="identify_placeholder">Ici, vous marquerez une position et l’application vous dira de quel accord il s’agit.</string>
+</resources>

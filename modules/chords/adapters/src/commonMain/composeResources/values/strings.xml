@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chords_title">Chords</string>
+    <string name="chords_placeholder">Here you will choose a chord and see how to play it.</string>
+    <string name="identify_title">Identify</string>
+    <string name="identify_placeholder">Here you will mark a fretting and the app will tell you which chord it is.</string>
+</resources>

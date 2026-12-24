@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chords_title">Acordes</string>
+    <string name="chords_placeholder">Aquí elegirás un acorde y verás cómo tocarlo.</string>
+    <string name="identify_title">Identificar</string>
+    <string name="identify_placeholder">Aquí marcarás una posición y la app te dirá qué acorde es.</string>
+</resources>

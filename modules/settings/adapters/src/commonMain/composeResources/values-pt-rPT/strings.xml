@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Definições</string>
+    <string name="settings_general_header">Geral</string>
+    <string name="settings_instrument_title">Instrumento</string>
+    <string name="settings_naming_system_title">Nomes das notas</string>
+    <string name="settings_handedness_title">Lateralidade</string>
+    <string name="settings_diagram_header">Diagramas</string>
+    <string name="settings_orientation_title">Orientação do diagrama</string>
+    <string name="settings_symbols_header">Símbolos dos acordes</string>
+    <string name="symbol_major_seventh_title">Sétima maior</string>
+    <string name="symbol_minor_title">Menor</string>
+    <string name="symbol_diminished_title">Diminuto</string>
+    <string name="symbol_augmented_title">Aumentado</string>
+    <string name="symbol_half_diminished_title">Meio-diminuto</string>
+    <string name="dialog_cancel">Cancelar</string>
+
+    <string name="instrument_guitar">Guitarra</string>
+    <string name="instrument_laud">Laúd</string>
+    <string name="instrument_bandurria">Bandurria</string>
+    <string name="instrument_ukulele">Ukulele</string>
+    <string name="naming_system_solfege">Solfejo (Do Re Mi)</string>
+    <string name="naming_system_english">Inglês (C D E)</string>
+    <string name="naming_system_german">Alemão (C D E … H)</string>
+    <string name="handedness_right">Para destros</string>
+    <string name="handedness_left">Para canhotos</string>
+    <string name="orientation_follow_screen">Seguir o ecrã</string>
+    <string name="orientation_vertical">Sempre vertical</string>
+    <string name="orientation_horizontal">Sempre horizontal</string>
+
+    <string name="setup_title">Configuração inicial</string>
+    <string name="setup_step">Passo %1$d de %2$d</string>
+    <string name="setup_instrument_question">Que instrumento tocas?</string>
+    <string name="setup_naming_system_question">Como chamas às notas?</string>
+    <string name="setup_handedness_question">Tocas como destro ou como canhoto?</string>
+    <string name="setup_change_later">Podes alterar isto mais tarde nas Definições.</string>
+    <string name="setup_previous">Anterior</string>
+    <string name="setup_next">Seguinte</string>
+    <string name="setup_finish">Começar</string>
+</resources>

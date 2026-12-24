@@ -47,7 +47,7 @@ spotless {
 dependencyAnalysis {
     structure {
         // On Android, each Compose Multiplatform artifact only redirects to the Jetpack one with the classes.
-        listOf("foundation", "material3", "runtime", "ui").forEach { name ->
+        listOf("animation", "foundation", "material3", "runtime", "ui").forEach { name ->
             bundle("compose-$name") {
                 primary("org.jetbrains.compose.$name:$name")
                 includeGroup("org.jetbrains.compose.$name")
@@ -56,6 +56,15 @@ dependencyAnalysis {
         }
         // Libraries published in several artifacts that are declared through their main one.
         bundle("activity") { includeGroup("androidx.activity") }
+        bundle("datastore") {
+            primary("androidx.datastore:datastore-preferences")
+            includeGroup("androidx.datastore")
+        }
+        bundle("navigation") {
+            primary("org.jetbrains.androidx.navigation:navigation-compose")
+            includeGroup("org.jetbrains.androidx.navigation")
+            includeGroup("androidx.navigation")
+        }
         bundle("robolectric") { includeGroup("org.robolectric") }
         bundle("roborazzi") { includeGroup("io.github.takahirom.roborazzi") }
     }

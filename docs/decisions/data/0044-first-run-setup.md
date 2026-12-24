@@ -2,11 +2,11 @@
 
 | Field | Value |
 |---|---|
-| Status | Accepted |
+| Status | Superseded |
 | Date | 2026-12-21 |
 | Area | UI |
 | Supersedes | — |
-| Superseded by | — |
+| Superseded by | [0066](0066-first-run-setup-three-steps.md) |
 | Extends | — |
 | Extended by | — |
 

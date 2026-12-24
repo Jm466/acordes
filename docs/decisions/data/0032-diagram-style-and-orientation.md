@@ -8,7 +8,7 @@
 | Supersedes | — |
 | Superseded by | — |
 | Extends | [0010](0010-chord-diagram.md) |
-| Extended by | — |
+| Extended by | [0067](0067-diagram-orientation-setting.md) |
 
 ## Context
 

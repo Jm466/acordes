@@ -42,7 +42,6 @@ Decisions currently in force. Superseded decisions are not listed here; their fi
 | [0041](data/0041-sign-releases-in-ci.md) | Release builds signed in CI with keys kept in GitHub secrets | Distribution |
 | [0042](data/0042-chord-symbol-style.md) | Chord symbol style is a setting, with common symbols by default | UI |
 | [0043](data/0043-keep-screen-on.md) | The screen stays on while the app is in use, with no setting | UI |
-| [0044](data/0044-first-run-setup.md) | First launch asks for instrument, naming system, handedness and orientation | UI |
 | [0045](data/0045-no-claude-md.md) | AGENTS.md is the only agent instructions file; there is no CLAUDE.md | Process |
 | [0046](data/0046-logo.md) | Logo: whole white treble clef on a black background | UI |
 | [0047](data/0047-confirm-before-implementing.md) | Agents ask their questions and confirm their understanding before implementing | Process |
@@ -64,3 +63,7 @@ Decisions currently in force. Superseded decisions are not listed here; their fi
 | [0063](data/0063-search-chords-by-name.md) | Chords can be searched by typing their name in any naming system, with or without spaces, in any case and with any symbol | Domain |
 | [0064](data/0064-search-suggestion-above-keyboard.md) | While typing a search, a suggestion appears above the keyboard | UI |
 | [0065](data/0065-learning-section.md) | The app has a learning section; concepts such as "without fifth" link to it, and one page explains every search option | UI |
+| [0066](data/0066-first-run-setup-three-steps.md) | First launch asks for instrument, naming system and handedness, one step at a time with every answer preselected; Next and Previous, no skip | UI |
+| [0067](data/0067-diagram-orientation-setting.md) | Diagram orientation is a setting: follow the screen (default), always vertical or always horizontal | UI |
+| [0068](data/0068-main-navigation.md) | Four sections (Chords, Identify, Learn, Settings) in an adaptive navigation bar that becomes a rail on wide windows | UI |
+| [0069](data/0069-settings-and-navigation-libraries.md) | Settings stored with DataStore in a `settings` capability; navigation with Navigation Compose and the adaptive navigation suite | Architecture |

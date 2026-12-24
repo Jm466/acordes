@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chords_title">Akkorde</string>
+    <string name="chords_placeholder">Hier wählst du einen Akkord und siehst, wie man ihn spielt.</string>
+    <string name="identify_title">Erkennen</string>
+    <string name="identify_placeholder">Hier markierst du einen Griff und die App sagt dir, welcher Akkord es ist.</string>
+</resources>

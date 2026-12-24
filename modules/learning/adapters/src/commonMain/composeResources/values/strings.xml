@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="learning_title">Learn</string>
+    <string name="learning_placeholder">Here you will find explanations of the musical concepts the app uses.</string>
+</resources>
