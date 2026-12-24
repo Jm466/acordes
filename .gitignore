@@ -4,6 +4,9 @@ build/
 !gradle/wrapper/gradle-wrapper.jar
 .kotlin/
 
+# --- Development environment (JDK and Android SDK installed by scripts/install-dev-environment.sh) ---
+.tools/
+
 # --- Android ---
 local.properties
 captures/
