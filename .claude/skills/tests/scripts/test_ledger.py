@@ -91,12 +91,31 @@ def is_build_wide(path: str) -> bool:
     return path.endswith(".gradle.kts") or path.endswith("libs.versions.toml")
 
 
+def numstat(base: str) -> list[tuple[list[str], int]]:
+    """Paths and lines added + removed of each changed file; a renamed file has its old and new path."""
+    # With -z, a rename is "added\tremoved\t\0old\0new\0" instead of the unparseable "{old => new}" form.
+    fields = git("diff", "--numstat", "-z", base).split("\0")
+    entries = []
+    i = 0
+    while i < len(fields) and fields[i]:
+        added, removed, path = fields[i].split("\t", 2)
+        lines = (0 if added == "-" else int(added)) + (0 if removed == "-" else int(removed))
+        if path:
+            entries.append(([path], lines))
+            i += 1
+        else:
+            entries.append(([fields[i + 1], fields[i + 2]], lines))
+            i += 3
+    return entries
+
+
 def changed_lines(base: str) -> dict[str, int]:
     """Lines added + removed per file, including untracked files."""
     counts: dict[str, int] = {}
-    for line in git("diff", "--numstat", base).splitlines():
-        added, removed, path = line.split("\t", 2)
-        counts[path] = (0 if added == "-" else int(added)) + (0 if removed == "-" else int(removed))
+    for paths, lines in numstat(base):
+        # A renamed file changes both its old and its new place, even if no line changed.
+        for path in paths:
+            counts[path] = counts.get(path, 0) + lines
     for path in git("ls-files", "--others", "--exclude-standard").splitlines():
         try:
             counts[path] = len((repo_root() / path).read_text(errors="ignore").splitlines())
