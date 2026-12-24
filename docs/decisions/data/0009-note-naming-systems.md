@@ -2,11 +2,11 @@
 
 | Field | Value |
 |---|---|
-| Status | Accepted |
+| Status | Superseded |
 | Date | 2026-12-21 |
 | Area | Domain |
 | Supersedes | — |
-| Superseded by | — |
+| Superseded by | [0062](0062-note-naming-and-chord-names.md) |
 | Extends | — |
 | Extended by | [0025](0025-root-selector-sharp-flat.md) |
 

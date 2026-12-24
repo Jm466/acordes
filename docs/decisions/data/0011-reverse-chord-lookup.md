@@ -8,7 +8,7 @@
 | Supersedes | — |
 | Superseded by | — |
 | Extends | — |
-| Extended by | — |
+| Extended by | [0060](0060-identify-chords-without-fifth.md) |
 
 ## Context
 

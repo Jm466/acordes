@@ -17,6 +17,8 @@ Acordes is a free and open-source mobile app that shows how to play chords on st
 - **Capo** support.
 - **Chord playback** synthesized on the device, strummed or arpeggiated, or one string at a time.
 - **Reverse lookup:** mark a fretting and the app names the chord.
+- **Search by name:** type a chord's name in any naming system, with a suggestion above the keyboard as you type.
+- **Learning section** that explains the musical concepts the app uses.
 - **Favorites.**
 - **Accessible:** diagrams are described to screen readers.
 - **Languages:** English, Spanish, Portuguese, French, German and Italian.

@@ -12,6 +12,7 @@ The rules of each area live in a skill ([decision 0049](docs/decisions/data/0049
 | [architecture](.claude/skills/architecture/SKILL.md) | Adding or moving code: capabilities, modules, packages, entities, use cases, ports, adapters, screens |
 | [gradle-build](.claude/skills/gradle-build/SKILL.md) | Adding a module or a dependency, or changing Gradle, the quality tools or the CI |
 | [voicings](.claude/skills/voicings/SKILL.md) | Changing how voicings are generated, fingered, ranked or filtered, or adding usual shapes |
+| [chords-and-notation](.claude/skills/chords-and-notation/SKILL.md) | Changing chord types, root spelling, chord identification, note and chord names, chord symbols, the chord search or favorite chords |
 | [localized-texts](.claude/skills/localized-texts/SKILL.md) | Writing any text the user can see or hear |
 | [writing-tests](.claude/skills/writing-tests/SKILL.md) | Adding a feature, fixing a bug, adding a port or writing tests |
 | [tests](.claude/skills/tests/SKILL.md) | Finishing a task, and before every commit, to decide which tests to run |

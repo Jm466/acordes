@@ -14,7 +14,7 @@ description: Add, change and use user-visible texts through Compose Multiplatfor
 - Write each language correctly, with its accents and punctuation (`ñ`, opening `¿` and `¡` in Spanish).
 - Name keys in snake_case after where they appear and what they are: `settings_naming_system_title`, `diagram_play_string_description`.
 - Content descriptions and spoken chord diagram descriptions are texts too, and follow these rules ([0027](../../../docs/decisions/data/0027-accessibility.md)).
-- Note names (Do Re Mi, C D E, H) are not translations: they come from the naming system in `notation`, a setting independent of the UI language ([0009](../../../docs/decisions/data/0009-note-naming-systems.md)).
+- Note names (Do Re Mi, C D E, H) are not translations: they come from the naming system in `notation`, a setting independent of the UI language ([0062](../../../docs/decisions/data/0062-note-naming-and-chord-names.md)). Chord names and the chord search also come from `notation`; the explanations of the learning section are texts ([0065](../../../docs/decisions/data/0065-learning-section.md)).
 - The app's name is the exception: it is the same in every language ([0023](../../../docs/decisions/data/0023-app-name.md)) and the launcher only reads Android resources, so it lives once, as `app_name`, in `app/src/main/res/values/strings.xml`.
 - Texts only for developers (logs, exception messages that never reach the user) stay in English in the code.
 

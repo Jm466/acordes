@@ -11,7 +11,6 @@ Decisions currently in force. Superseded decisions are not listed here; their fi
 | [0005](data/0005-compute-voicings.md) | Chord voicings are computed from tuning and chord formula, not stored | Domain |
 | [0007](data/0007-supported-instruments.md) | Initial instruments: guitar, laúd, bandurria and ukulele | Domain |
 | [0008](data/0008-initial-chord-types.md) | Initial chord types are the 13 common ones; no slash chords yet | Domain |
-| [0009](data/0009-note-naming-systems.md) | Solfège, English and German naming, as a setting independent of the UI language | Domain |
 | [0010](data/0010-chord-diagram.md) | Vector chord diagram with finger numbers, a hand drawing and left-handed mode | UI |
 | [0011](data/0011-reverse-chord-lookup.md) | The app identifies a chord from a fretting marked by the user | Domain |
 | [0012](data/0012-chord-playback.md) | Chords can be played as sound, synthesized on the device | Audio |
@@ -26,7 +25,6 @@ Decisions currently in force. Superseded decisions are not listed here; their fi
 | [0021](data/0021-material-3.md) | Material 3 with dark mode and dynamic color | UI |
 | [0022](data/0022-tablets-and-landscape.md) | Phones and tablets, portrait and landscape | UI |
 | [0023](data/0023-app-name.md) | The app is named "Acordes" | Distribution |
-| [0025](data/0025-root-selector-sharp-flat.md) | Root selector with 12 common spellings and a ♯/♭ toggle | UI |
 | [0026](data/0026-capo-and-alternative-tunings.md) | Model supports capo and alternative tunings; the UI offers only the capo | Domain |
 | [0027](data/0027-accessibility.md) | Accessibility built in, including spoken chord diagrams | UI |
 | [0028](data/0028-favorites-datastore.md) | Favorites stored in DataStore and shown first; no database | Domain |
@@ -60,3 +58,9 @@ Decisions currently in force. Superseded decisions are not listed here; their fi
 | [0057](data/0057-launch-on-emulators-in-ci.md) | CI launches the app on emulators with API 24 and the target version | Process |
 | [0058](data/0058-maven-central-mirror-in-ci.md) | CI downloads dependencies from Google's mirror of Maven Central | Process |
 | [0059](data/0059-app-code-under-modules.md) | The app's code and its capabilities live under `modules/`, with project paths such as `:modules:chords:domain`; `build-logic/` stays at the root | Architecture |
+| [0060](data/0060-identify-chords-without-fifth.md) | Chord identification accepts chords of four or more notes without their perfect fifth, marked incomplete; the root in the bass comes first | Domain |
+| [0061](data/0061-favorites-scope.md) | Favorite chords are shared by every instrument; favorite voicings belong to an instrument, capo and tuning; the stores use `suspend` functions only | Domain |
+| [0062](data/0062-note-naming-and-chord-names.md) | Solfège, English and German naming as a setting; 12-note root selector with ♯/♭ toggle; solfège chord names with a space ("Do m7"), double accidentals as ♯♯ and ♭♭ | Domain |
+| [0063](data/0063-search-chords-by-name.md) | Chords can be searched by typing their name in any naming system, with or without spaces, in any case and with any symbol | Domain |
+| [0064](data/0064-search-suggestion-above-keyboard.md) | While typing a search, a suggestion appears above the keyboard | UI |
+| [0065](data/0065-learning-section.md) | The app has a learning section; concepts such as "without fifth" link to it, and one page explains every search option | UI |

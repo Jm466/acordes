@@ -33,8 +33,10 @@ dependencyResolutionManagement {
 rootProject.name = "acordes"
 
 include(":modules:app")
+include(":modules:chords:core")
 include(":modules:chords:domain")
 include(":modules:instruments:domain")
 include(":modules:music:domain")
+include(":modules:notation:domain")
 include(":modules:voicings:core")
 include(":modules:voicings:domain")

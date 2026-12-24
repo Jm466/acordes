@@ -8,7 +8,7 @@
 | Supersedes | — |
 | Superseded by | — |
 | Extends | [0008](0008-initial-chord-types.md) |
-| Extended by | — |
+| Extended by | [0062](0062-note-naming-and-chord-names.md) |
 
 ## Context
 

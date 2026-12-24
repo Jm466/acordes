@@ -2,11 +2,11 @@
 
 | Field | Value |
 |---|---|
-| Status | Accepted |
+| Status | Superseded |
 | Date | 2026-12-21 |
 | Area | UI |
 | Supersedes | — |
-| Superseded by | — |
+| Superseded by | [0062](0062-note-naming-and-chord-names.md) |
 | Extends | [0009](0009-note-naming-systems.md) |
 | Extended by | — |
 
