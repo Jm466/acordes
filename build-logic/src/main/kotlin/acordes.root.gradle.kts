@@ -10,19 +10,20 @@ plugins {
 }
 
 val spdxHeader = "// SPDX-License-Identifier: GPL-3.0-or-later\n\n"
-val generated = arrayOf("**/build/**", "**/.gradle/**", "**/.kotlin/**")
+// Generated files, and the JDK and Android SDK that scripts/install-dev-environment.sh installs in .tools/.
+val notProjectFiles = arrayOf("**/build/**", "**/.gradle/**", "**/.kotlin/**", ".tools/**")
 
 spotless {
     kotlin {
         target("**/*.kt")
-        targetExclude(*generated)
+        targetExclude(*notProjectFiles)
         ktlint(catalogVersion("ktlint"))
             .customRuleSets(listOf("io.nlopez.compose.rules:ktlint:${catalogVersion("composeRulesKtlint")}"))
         licenseHeader(spdxHeader)
     }
     kotlinGradle {
         target("**/*.gradle.kts")
-        targetExclude(*generated)
+        targetExclude(*notProjectFiles)
         ktlint(catalogVersion("ktlint"))
         // Scripts have no package statement: the code starts at the first line that is not the header.
         licenseHeader(spdxHeader, "^(?!// SPDX).+$")
@@ -30,13 +31,13 @@ spotless {
     format("markdown") {
         target("**/*.md")
         // Committed decision records must not change (decision 0001).
-        targetExclude(*generated, "docs/decisions/data/**")
+        targetExclude(*notProjectFiles, "docs/decisions/data/**")
         trimTrailingWhitespace()
         endWithNewline()
     }
     format("yaml") {
         target("**/*.yml", "**/*.yaml")
-        targetExclude(*generated)
+        targetExclude(*notProjectFiles)
         trimTrailingWhitespace()
         leadingTabsToSpaces(2)
         endWithNewline()

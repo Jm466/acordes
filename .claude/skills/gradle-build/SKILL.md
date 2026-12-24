@@ -12,7 +12,7 @@ Ask the user before adding a dependency, a plugin, a tool or an exception to a r
 | Path | Contains |
 |---|---|
 | `gradle/libs.versions.toml` | Every version and dependency |
-| `build-logic/` | Convention plugins: `acordes.pure` for `domain` and `core`, `acordes.app` for `:app`, `acordes.quality` (applied by both) and `acordes.root` |
+| `build-logic/` | Convention plugins: `acordes.pure` for `domain` and `core`, `acordes.app` for `:modules:app`, `acordes.quality` (applied by both) and `acordes.root` |
 | `config/` | detekt and Android Lint configuration, and the git hooks |
 | `gradle.properties` | The app version, from which `versionCode` is derived ([0036](../../../docs/decisions/data/0036-semantic-versioning.md)) |
 | `gradle/verification-metadata.xml` | Checksum of every dependency ([0014](../../../docs/decisions/data/0014-offline-no-permissions.md)) |
@@ -39,7 +39,7 @@ Ask the user before adding a dependency, a plugin, a tool or an exception to a r
 2. Update the checksums with an empty Gradle home, because files that are already cached are left out:
 
    ```sh
-   GRADLE_USER_HOME=$(mktemp -d) ./gradlew --write-verification-metadata sha256 check :app:assembleDebug :app:assembleRelease
+   GRADLE_USER_HOME=$(mktemp -d) ./gradlew --write-verification-metadata sha256 check :modules:app:assembleDebug :modules:app:assembleRelease
    ```
 
 3. When AGP changes, add by hand the checksums of the `osx` and `windows` files of `aapt2`: Gradle only writes those of the system it runs on.

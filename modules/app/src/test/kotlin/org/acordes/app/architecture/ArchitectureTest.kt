@@ -12,7 +12,7 @@ import kotlin.test.assertEquals
 
 /** The conventions of decisions 0004, 0017 and 0051 that Gradle's module boundaries do not enforce. */
 class ArchitectureTest {
-    private val sources = Konsist.scopeFromProduction().files.filterNot { it.projectPath.startsWith("/build-logic/") }
+    private val sources = Konsist.scopeFromProduction().files.filter { it.projectPath.startsWith(MODULES_FOLDER) }
 
     @Test
     fun `packages follow the capability and layer of the module`() {
@@ -46,7 +46,8 @@ class ArchitectureTest {
         }
     }
 
-    private fun KoFileDeclaration.moduleDirectory(): String = projectPath.substringBefore("/src/").removePrefix("/")
+    private fun KoFileDeclaration.moduleDirectory(): String =
+        projectPath.substringBefore("/src/").removePrefix(MODULES_FOLDER)
 
     private fun KoFileDeclaration.isInLayer(layer: String): Boolean = moduleDirectory().endsWith("/$layer")
 
@@ -61,6 +62,7 @@ class ArchitectureTest {
 
     private companion object {
         const val MAX_FILES_PER_PACKAGE = 15
+        const val MODULES_FOLDER = "/modules/"
         val CORE_IMPORT = Regex("""org\.acordes\.\w+\.core\..+""")
     }
 }

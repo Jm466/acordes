@@ -6,6 +6,6 @@ plugins {
 
 kotlin {
     sourceSets.commonMain.dependencies {
-        api(project(":music:domain"))
+        api(project(":modules:music:domain"))
     }
 }

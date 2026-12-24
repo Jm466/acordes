@@ -31,7 +31,7 @@ description: Write unit, architecture and screenshot tests for Acordes — where
 - They run on the JVM with Robolectric, without an emulator: `@RunWith(RobolectricTestRunner::class)` and `@GraphicsMode(GraphicsMode.Mode.NATIVE)`.
 - Use `@Config(sdk = [26])` or later: below API 26 Robolectric draws a blank image.
 - The images live in `src/test/screenshots/` and are versioned. `check` fails when the screen differs from them.
-- After an intended visual change, record them with `./gradlew :app:recordRoborazziDebug`, and look at every image that changed before committing it.
+- After an intended visual change, record them with `./gradlew :modules:app:recordRoborazziDebug`, and look at every image that changed before committing it.
 
 ## Steps
 

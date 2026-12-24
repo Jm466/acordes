@@ -67,12 +67,14 @@ def save_ledger(ledger: dict) -> None:
 
 
 def module_of(path: str) -> str | None:
-    """Map a file path to its Gradle module path, e.g. chords/domain/... -> :chords:domain."""
+    """Map a file path to its Gradle module path, e.g. modules/chords/domain/... -> :modules:chords:domain."""
     parts = path.split("/")
-    if parts[0] == "app" and len(parts) > 1:
-        return ":app"
-    if len(parts) > 2 and parts[1] in LAYERS:
-        return f":{parts[0]}:{parts[1]}"
+    if parts[0] != "modules":
+        return None
+    if len(parts) > 2 and parts[1] == "app":
+        return ":modules:app"
+    if len(parts) > 3 and parts[2] in LAYERS:
+        return f":modules:{parts[1]}:{parts[2]}"
     return None
 
 

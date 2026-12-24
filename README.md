@@ -32,7 +32,7 @@ Planned for [F-Droid](https://f-droid.org) and Google Play, built reproducibly s
 ## Technology
 
 - [Kotlin](https://kotlinlang.org) and [Compose Multiplatform](https://www.jetbrains.com/compose-multiplatform/), targeting Android (API 24+).
-- Hexagonal architecture, with top-level modules named after what the app does (`chords`, `voicings`, `instruments`, `notation`, `diagrams`, `playback`), each split into `domain`, `core` and `adapters`.
+- Hexagonal architecture, with modules under `modules/` named after what the app does (`chords`, `voicings`, `instruments`, `notation`, `diagrams`, `playback`), each split into `domain`, `core` and `adapters`.
 - Strict formatting, static analysis and test coverage checks, enforced in CI.
 
 ## Building
@@ -40,7 +40,7 @@ Planned for [F-Droid](https://f-droid.org) and Google Play, built reproducibly s
 You need JDK 21 and the Android SDK (`ANDROID_HOME` or `sdk.dir` in `local.properties`).
 
 ```sh
-./gradlew :app:installDebug   # install on a connected device
+./gradlew :modules:app:installDebug   # install on a connected device
 ./gradlew check               # every test and quality check
 ./gradlew spotlessApply       # fix the formatting
 ./gradlew installGitHooks     # check formatting and detekt before each commit

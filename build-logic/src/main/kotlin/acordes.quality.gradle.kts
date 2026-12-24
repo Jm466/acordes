@@ -13,7 +13,7 @@ plugins {
 }
 
 // Modules of different capabilities share their name, so the group tells them apart in dependency resolution.
-private val capabilityPath = project.path.substringBeforeLast(':')
+private val capabilityPath = project.path.removePrefix(":modules").substringBeforeLast(':')
 group = "org.acordes" + capabilityPath.replace(':', '.')
 
 detekt {

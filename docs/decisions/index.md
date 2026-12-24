@@ -59,3 +59,4 @@ Decisions currently in force. Superseded decisions are not listed here; their fi
 | [0056](data/0056-generated-and-usual-voicings.md) | All playable voicings up to fret 12 within each instrument's span, ranked; hand-written usual shapes come first and may omit the fifth | Domain |
 | [0057](data/0057-launch-on-emulators-in-ci.md) | CI launches the app on emulators with API 24 and the target version | Process |
 | [0058](data/0058-maven-central-mirror-in-ci.md) | CI downloads dependencies from Google's mirror of Maven Central | Process |
+| [0059](data/0059-app-code-under-modules.md) | The app's code and its capabilities live under `modules/`, with project paths such as `:modules:chords:domain`; `build-logic/` stays at the root | Architecture |

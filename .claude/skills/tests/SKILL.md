@@ -28,7 +28,7 @@ Follow these steps once the task's work is done, before committing:
 2. **Record** the task with its final size and the modules it touched:
 
    ```sh
-   python3 .claude/skills/tests/scripts/test_ledger.py add small "voicings: tweak barre detection" -m :voicings:domain
+   python3 .claude/skills/tests/scripts/test_ledger.py add small "voicings: tweak barre detection" -m :modules:voicings:domain
    ```
 
    The script adds the task's points to those accumulated since the last full run and prints the **level** to apply, with the exact commands.
@@ -73,13 +73,13 @@ So three small tasks add up to a medium one, and two medium ones to a large one.
 
 ### Affected tests
 
-The affected tests are those of every module the task changed **plus every module that depends on them**: a change to `:music:domain` affects nearly the whole app, and that is intended. Gradle computes the dependents with `buildDependents`, which builds and checks (unit tests, Android Lint) the module and all modules that depend on it:
+The affected tests are those of every module the task changed **plus every module that depends on them**: a change to `:modules:music:domain` affects nearly the whole app, and that is intended. Gradle computes the dependents with `buildDependents`, which builds and checks (unit tests, Android Lint) the module and all modules that depend on it:
 
 ```sh
-./gradlew :voicings:domain:buildDependents :voicings:core:buildDependents
+./gradlew :modules:voicings:domain:buildDependents :modules:voicings:core:buildDependents
 ```
 
-Module paths follow the structure of [0004](../../../docs/decisions/data/0004-hexagonal-screaming-architecture.md): `<capability>/<layer>/` is the module `:<capability>:<layer>`, and `app/` is `:app`.
+Module paths follow the structure of [0004](../../../docs/decisions/data/0004-hexagonal-screaming-architecture.md) and [0059](../../../docs/decisions/data/0059-app-code-under-modules.md): `modules/<capability>/<layer>/` is the module `:modules:<capability>:<layer>`, and `modules/app/` is `:modules:app`.
 
 ### All tests
 
